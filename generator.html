@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        input{
+            width: 25px;
+            border-width: 2px;
+            border-radius: 5px;
+            margin: 10px;
+        }
+        .page{
+            display: grid;
+            place-items: center;
+        }
+        .inpBox{
+            margin-top: 20px;
+            background-color: lightskyblue;
+            width: 500px;
+            display: grid;
+            place-items: center;
+            padding: 5px;
+        }
+        .btn{
+            margin: 10px;
+            background-color: crimson;
+            width: 70px;
+            padding: 5px;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <div class="inpBox">
+            <h1>Times Table Generator</h1>
+            <label for="start">Enter Starting Number</label>           
+            <input type="number" id="startNum">
+            <label for="stop">Enter End Point</label>
+            <input type="number" id="endNum">
+            <button class="btn" onclick="numGen()">Generate</button>
+        </div>
+        <div id="timesTables"></div>
+    </div>
+</body>
+</html>
+<script>
+    function numGen(number) {
+        let startNum = document.getElementById('startNum').value.trim()
+        let endNum = document.getElementById('endNum').value.trim()
+        let outPut = document.getElementById('timesTables')
+        
+        // for (let i = 1; i < 13; i++) {
+        //     outPut.innerHTML = `${startNum} * ${i} = ${startNum * i}`
+        // }
+    //     outPut.innerHTML = `Multiplication Table for ${number}`
+    //     for (let i = 0; i < 13; i++) {
+    //         outPut += `${number} * ${i} = ${number * i}\n` 
+    //     }
+    if (startNum,endNum = null || startNum,endNum= undefined) {
+        outPut.innerHTML = "Please enter 2 valid numbers"
+    } else if(startNum > endNum)[startNum, endNum] = [endNum, startNum];{
+        for (let num = startNum; num <= endNum; num++){
+        intermid = `${num}*${i} = ${num * i}`     
+        }
+        outPut.innerHTML = `Multiplication Table for ${num}` + intermid
+    }
+
+    
+    
+    }
+
+</script>
